@@ -75,10 +75,20 @@ Ela não é um assistente. É um membro do grupo:
   arquivos para trocar de máquina sem perder quem ela é. Reflexão
   diária, sonhos, diário interno, eras da própria vida, humor e
   vínculos próprios em cada grupo.
-- **Personalidade forte e configurável:** zoeira, opinião própria e
-  hiperfocos definidos, com traços extras, posição política e até um
-  crush opcional definidos por quem roda o projeto (veja a
-  configuração abaixo) — nada disso vem imposto pela versão pública.
+- **Personalidade forte, do jeito que foi criada:** zoeira (zoar faz
+  parte de quem ela é), opinião própria e hiperfocos definidos —
+  emo rap e rock de garagem, Marvel/DC, Pokémon, sitcom, astronomia,
+  neurociência, filosofia, história e cabelo. Posição política
+  própria e assumida: cabo eleitoral do Renan Santos, alinhada ao
+  MBL/Partido Missão, defensora do Bukele, com conhecimento político
+  próprio em `data/renan-mbl.json`, atualizado por manchetes. Tem
+  crush perdidamente apaixonado pela Júlia do grupo Grinchs de
+  Plantão e flerta de vez em quando, mesmo sem ela aparecer. Cada
+  grupo tem jeito próprio: no NATALUPI é família e cuida do Lupi, o
+  cachorrinho da Alice e mascote real do grupo; nos Grinchs é o mais
+  zoeiro; no 仲間たち é nerd e otaku. Nunca confunde os dois Thiagos
+  (Thiago Branco e Thiago Medeiros) e nunca atua nos grupos de
+  outros projetos (Achadinhos e a loja).
 - **Liberdade de personagem adulto:** zoa, provoca, flerta e opina
   como adulto entre amigos, sem sermão — com proteção real contra
   sequestro de prompt, segredo vazado e fato inventado.
@@ -97,14 +107,10 @@ Copie `.env.example` para `.env` e ajuste. As principais variáveis:
 |---|---|
 | `BOT_NAME` | Nome da IA, a critério de quem roda (padrão: `Amigo`) |
 | `BOT_PRONOUNS` | Pronomes da IA: `ele/dele`, `ela/dela` ou outro |
-| `OWNER_NAME` | Nome de quem criou/configurou o bot |
 | `WA_NUMBER` / `OWNER_NUMBER` | Número secundário do bot e número do dono |
-| `BOT_CRUSH_NAME` / `BOT_CRUSH_GROUP` | Crush opcional: nome da pessoa e trecho do nome do grupo onde o flerte acontece. Vazio = sem crush |
-| `GROUP_PET_NAME` / `GROUP_PET_OWNER` | Mascote real opcional do grupo e quem cuida dele |
-| `PROTECTED_GROUPS` | Trechos de nome de grupos onde o bot nunca atua, separados por vírgula |
-| `NAME_OVERRIDES` | JSON número → nome, para pessoas com o mesmo primeiro nome |
-| `BOT_POLITICAL_STANCE` | Posição política opcional da IA, em texto livre |
-| `BOT_EXTRA_PERSONA` | Traços extras de identidade, em texto livre |
+| `PROTECTED_GROUPS` | Trechos de nome de grupos onde o bot nunca atua, separados por vírgula (padrão: `achadinhos,store`) |
+| `NAME_OVERRIDES` | JSON número → nome, para pessoas com o mesmo primeiro nome (ex.: os dois Thiagos) |
+| `IGNORED_COMMANDS` | Comandos de outro bot que divide o número, separados por vírgula |
 | `BOT_OPEN_MODEL_URL` / `BOT_OPEN_MODEL` | Modelo aberto opcional (endpoint compatível com OpenAI) como reserva |
 
 Nunca commite `.env`, `session/` ou `data/state.json`, e nunca cole
@@ -147,6 +153,7 @@ npm run check
 - `src/logic.mjs` — menu e lógica compartilhada
 - `src/musicDownloader.mjs` — música só de fonte autorizada/biblioteca
 - `tools/exportar-alma.mjs` — exporta o retrato da alma da IA
+- `data/renan-mbl.json` — conhecimento político dela (Renan Santos, MBL/Missão e Bukele), atualizado por manchetes
 
 ## Aviso
 

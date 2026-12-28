@@ -1,4 +1,4 @@
-// Music Downloader — módulo independente do do bot bot.
+// Music Downloader — módulo independente do bot de amigos.
 //
 // Fontes AUTORIZADAS apenas: Internet Archive, restrito a itens com
 // licença Creative Commons ou domínio público (licenseurl). Nada de

@@ -21,12 +21,11 @@ export function isLink(text) {
   );
 }
 
-// Grupos protegidos são configuração de quem roda: PROTECTED_GROUPS
-// com trechos de nome separados por vírgula (ex.: "loja,ofertas").
-// Sem configuração, nenhum grupo é protegido por padrão.
-export function isProtectedGroupName(subject, patterns = process.env.PROTECTED_GROUPS || "") {
-  const list = String(patterns || "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
-  if (!list.length) return false;
+// Grupos de outros projetos do Mackson (Achadinhos e a loja): este
+// bot nunca atua neles, mesmo dividindo o mesmo número secundário.
+// Quem rodar pode trocar os trechos em PROTECTED_GROUPS (vírgula).
+export function isProtectedGroupName(subject, patterns = process.env.PROTECTED_GROUPS || "achadinhos,store") {
+  const list = String(patterns || "").split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
   const name = String(subject || "").toLowerCase();
   return list.some((p) => name.includes(p));
 }

@@ -1,4 +1,4 @@
-// Extras do do bot bot: cassino, social, jogos e utilidades.
+// Extras do bot de amigos: cassino, social, jogos e utilidades.
 // Dados e lógica pura; os comandos ficam no bot.mjs.
 
 export const FORCA_WORDS = [
@@ -555,8 +555,8 @@ export const FORCA_WORDS = [
   { word: "jegue", hint: "Nordeste" },
 ];
 // Verdade ou desafio leve, pra brincar no grupo sem pergunta estranha
-// ou constrangedora (correção do dono do bot em 25/12/2026, depois do
-// "oxi, muda isso aí" no grupo família).
+// ou constrangedora (correção do Mackson em 25/12/2026, depois do
+// "oxi, muda isso aí" no NATALUPI).
 export const VERDADES = [
   "Qual foi a maior vergonha que tu já passou em público?",
   "Qual é o teu maior medo bobo?",
@@ -816,7 +816,7 @@ export const CAPITAIS = [
   { place: "Ceará", answer: "fortaleza" }, { place: "Pernambuco", answer: "recife" },
 ];
 export const ACOES = [
-  { sym: "RESE", name: "Resenha S.A.", base: 50 },
+  { sym: "GRIN", name: "Grinchs S.A.", base: 50 },
   { sym: "AMIG", name: "Amigo Tech", base: 120 },
   { sym: "FORR", name: "Forró Records", base: 30 },
   { sym: "PIZZ", name: "Pizza do Plantão", base: 80 },
