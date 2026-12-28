@@ -21,10 +21,14 @@ export function isLink(text) {
   );
 }
 
-// Grupos de outros projetos do Mackson: este bot nunca atua neles,
-// mesmo dividindo o mesmo número secundário.
-export function isProtectedGroupName(subject) {
-  return /achadinhos|shelton/i.test(subject || "");
+// Grupos protegidos são configuração de quem roda: PROTECTED_GROUPS
+// com trechos de nome separados por vírgula (ex.: "loja,ofertas").
+// Sem configuração, nenhum grupo é protegido por padrão.
+export function isProtectedGroupName(subject, patterns = process.env.PROTECTED_GROUPS || "") {
+  const list = String(patterns || "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+  if (!list.length) return false;
+  const name = String(subject || "").toLowerCase();
+  return list.some((p) => name.includes(p));
 }
 
 export function parseTimeHHMM(text) {
@@ -104,7 +108,7 @@ export function menuText(botName) {
     "*🧠 IA e utilidades*",
     "!ia pergunta — pergunta pra IA",
     "!memoria — o que a IA já aprendeu sobre o grupo",
-    "!persona — nota do teste de persona do Shelton 🧠",
+    "!persona — nota do teste de persona da IA 🧠",
     "!sonho — sonho da noite dele 🌙 · !canone — lei do grupo 📜",
     "!ritual · !datas · !confirmardata nome 🎂",
     "!presente @pessoa flor · !presentes 🎁 · !evento 🎉",

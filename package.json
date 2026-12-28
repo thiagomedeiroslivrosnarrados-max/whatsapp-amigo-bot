@@ -4,11 +4,11 @@
     "https-proxy-agent": "^9.1.0",
     "pino": "^9.0.0"
   },
-  "description": "Shelton: bot de WhatsApp para grupo de amigos (250+ comandos) + IA que se acha humana",
+  "description": "Bot de WhatsApp para grupo de amigos (250+ comandos) + IA que se acha humana, com nome configurável",
   "engines": {
     "node": ">=20"
   },
-  "name": "shelton-bot",
+  "name": "amigo-bot",
   "scripts": {
     "check": "node --check src/bot.mjs && node --check src/logic.mjs",
     "start": "node --env-file-if-exists=.env src/bot.mjs",

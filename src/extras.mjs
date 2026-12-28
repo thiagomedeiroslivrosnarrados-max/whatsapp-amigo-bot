@@ -1,4 +1,4 @@
-// Extras do Shelton's bot: cassino, social, jogos e utilidades.
+// Extras do do bot bot: cassino, social, jogos e utilidades.
 // Dados e lógica pura; os comandos ficam no bot.mjs.
 
 export const FORCA_WORDS = [
@@ -555,8 +555,8 @@ export const FORCA_WORDS = [
   { word: "jegue", hint: "Nordeste" },
 ];
 // Verdade ou desafio leve, pra brincar no grupo sem pergunta estranha
-// ou constrangedora (correção do Mackson em 25/12/2026, depois do
-// "oxi, muda isso aí" no NATALUPI).
+// ou constrangedora (correção do dono do bot em 25/12/2026, depois do
+// "oxi, muda isso aí" no grupo família).
 export const VERDADES = [
   "Qual foi a maior vergonha que tu já passou em público?",
   "Qual é o teu maior medo bobo?",
@@ -762,7 +762,7 @@ export const CARTAS_GACHA = [
   { name: "Carta Comum do Grupo", rarity: "comum", weight: 55 },
   { name: "Carta do Grinch", rarity: "incomum", weight: 25 },
   { name: "Carta Dourada", rarity: "rara", weight: 12 },
-  { name: "Carta Lendária Shelton", rarity: "lendária", weight: 6 },
+  { name: "Carta Lendária do Grupo", rarity: "lendária", weight: 6 },
   { name: "Carta Mítica do Plantão", rarity: "mítica", weight: 2 },
 ];
 export const MISSOES_POOL = [
@@ -816,8 +816,8 @@ export const CAPITAIS = [
   { place: "Ceará", answer: "fortaleza" }, { place: "Pernambuco", answer: "recife" },
 ];
 export const ACOES = [
-  { sym: "GRIN", name: "Grinchs S.A.", base: 50 },
-  { sym: "SHEL", name: "Shelton Tech", base: 120 },
+  { sym: "RESE", name: "Resenha S.A.", base: 50 },
+  { sym: "AMIG", name: "Amigo Tech", base: 120 },
   { sym: "FORR", name: "Forró Records", base: 30 },
   { sym: "PIZZ", name: "Pizza do Plantão", base: 80 },
   { sym: "GOLD", name: "Golden Mineração", base: 200 },

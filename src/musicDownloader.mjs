@@ -1,4 +1,4 @@
-// Music Downloader — módulo independente do Shelton's bot.
+// Music Downloader — módulo independente do do bot bot.
 //
 // Fontes AUTORIZADAS apenas: Internet Archive, restrito a itens com
 // licença Creative Commons ou domínio público (licenseurl). Nada de
@@ -29,7 +29,7 @@ export function parsePlayQuery(text) {
 
 function getJson(url, agent, timeoutMs = SEARCH_TIMEOUT_MS) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, { agent, headers: { "User-Agent": "SheltonsBot/1.0 (music downloader autorizado)", "Accept-Encoding": "identity" } }, (res) => {
+    const req = https.get(url, { agent, headers: { "User-Agent": "AmigoBot/1.0 (music downloader autorizado)", "Accept-Encoding": "identity" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location)
         return getJson(res.headers.location, agent, timeoutMs).then(resolve, reject);
       if (res.statusCode !== 200) { res.resume(); return reject(new Error(`HTTP ${res.statusCode}`)); }
@@ -141,7 +141,7 @@ export async function resolveLink(url, agent) {
 
 function downloadBuffer(url, agent) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, { agent, headers: { "User-Agent": "SheltonsBot/1.0", "Accept-Encoding": "identity" } }, (res) => {
+    const req = https.get(url, { agent, headers: { "User-Agent": "AmigoBot/1.0", "Accept-Encoding": "identity" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location)
         return downloadBuffer(res.headers.location, agent).then(resolve, reject);
       if (res.statusCode !== 200) { res.resume(); return reject(new Error(`HTTP ${res.statusCode} no download`)); }
@@ -351,7 +351,7 @@ export async function searchAudiusDownloadable(query, agent) {
   // fetch global (o serviço roda com NODE_USE_ENV_PROXY=1): o https
   // direto aborta nas respostas do Audius atrás do proxy da máquina.
   const res = await fetch(
-    "https://api.audius.co/v1/tracks/search?query=" + encodeURIComponent(term) + "&app_name=SheltonsBot",
+    "https://api.audius.co/v1/tracks/search?query=" + encodeURIComponent(term) + "&app_name=AmigoBot",
     { signal: AbortSignal.timeout(SEARCH_TIMEOUT_MS) },
   );
   if (!res.ok) throw new Error(`Audius HTTP ${res.status}`);
@@ -380,7 +380,7 @@ export async function searchAudiusDownloadable(query, agent) {
     license: "download liberado pelo artista no Audius",
     fileName: `${t.id}.mp3`,
     size: 0,
-    url: `https://api.audius.co/v1/tracks/${t.id}/stream?app_name=SheltonsBot`,
+    url: `https://api.audius.co/v1/tracks/${t.id}/stream?app_name=AmigoBot`,
     page: `https://audius.co${t.permalink || ""}`,
   };
 }

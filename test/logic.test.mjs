@@ -43,8 +43,9 @@ test("nível e ship são estáveis", () => {
 });
 
 test("grupos de outros projetos são protegidos", () => {
-  assert.equal(isProtectedGroupName("Achadinhos & Ofertas 🔥"), true);
-  assert.equal(isProtectedGroupName("Shelton's Store — clientes"), true);
+  assert.equal(isProtectedGroupName("Loja — clientes", "loja,ofertas"), true);
+  assert.equal(isProtectedGroupName("Ofertas da semana", "loja,ofertas"), true);
+  assert.equal(isProtectedGroupName("Loja — clientes"), false);
   assert.equal(isProtectedGroupName("Resenha dos amigos"), false);
 });
 
