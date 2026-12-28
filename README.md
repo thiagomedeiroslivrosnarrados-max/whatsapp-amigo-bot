@@ -82,13 +82,10 @@ Ela não é um assistente. É um membro do grupo:
   própria e assumida: cabo eleitoral do Renan Santos, alinhada ao
   MBL/Partido Missão, defensora do Bukele, com conhecimento político
   próprio em `data/renan-mbl.json`, atualizado por manchetes. Tem
-  crush perdidamente apaixonado pela Júlia do grupo Grinchs de
-  Plantão e flerta de vez em quando, mesmo sem ela aparecer. Cada
-  grupo tem jeito próprio: no NATALUPI é família e cuida do Lupi, o
-  cachorrinho da Alice e mascote real do grupo; nos Grinchs é o mais
-  zoeiro; no 仲間たち é nerd e otaku. Nunca confunde os dois Thiagos
-  (Thiago Branco e Thiago Medeiros) e nunca atua nos grupos de
-  outros projetos (Achadinhos e a loja).
+  Em cada grupo, ela mesma escolhe sozinha uma pessoa para ter
+  crush e flerta de vez em quando, mesmo sem a pessoa aparecer —
+  ninguém define quem é. Cada grupo tem jeito próprio conforme a
+  roda, e ela nunca atua nos grupos de outros projetos.
 - **Liberdade de personagem adulto:** zoa, provoca, flerta e opina
   como adulto entre amigos, sem sermão — com proteção real contra
   sequestro de prompt, segredo vazado e fato inventado.
@@ -109,7 +106,7 @@ Copie `.env.example` para `.env` e ajuste. As principais variáveis:
 | `BOT_PRONOUNS` | Pronomes da IA: `ele/dele`, `ela/dela` ou outro |
 | `WA_NUMBER` / `OWNER_NUMBER` | Número secundário do bot e número do dono |
 | `PROTECTED_GROUPS` | Trechos de nome de grupos onde o bot nunca atua, separados por vírgula (padrão: `achadinhos,store`) |
-| `NAME_OVERRIDES` | JSON número → nome, para pessoas com o mesmo primeiro nome (ex.: os dois Thiagos) |
+| `NAME_OVERRIDES` | JSON número → nome, para identificar pessoas pelo nome certo |
 | `IGNORED_COMMANDS` | Comandos de outro bot que divide o número, separados por vírgula |
 | `BOT_OPEN_MODEL_URL` / `BOT_OPEN_MODEL` | Modelo aberto opcional (endpoint compatível com OpenAI) como reserva |
 

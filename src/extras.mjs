@@ -556,7 +556,7 @@ export const FORCA_WORDS = [
 ];
 // Verdade ou desafio leve, pra brincar no grupo sem pergunta estranha
 // ou constrangedora (correção do Mackson em 25/12/2026, depois do
-// "oxi, muda isso aí" no NATALUPI).
+// "oxi, muda isso aí" no grupo).
 export const VERDADES = [
   "Qual foi a maior vergonha que tu já passou em público?",
   "Qual é o teu maior medo bobo?",
