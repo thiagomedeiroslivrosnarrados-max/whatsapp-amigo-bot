@@ -1,0 +1,12 @@
+node_modules/
+session/
+data/state*.json
+data/persona-test.json
+data/erros-vigia.json
+data/clima-cache.json
+data/music-cache/
+data/sprites/
+data/stickers-reacao/
+.env
+*.log
+*.bak-*
