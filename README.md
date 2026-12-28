@@ -152,6 +152,15 @@ npm run check
 - `tools/exportar-alma.mjs` — exporta o retrato da alma da IA
 - `data/renan-mbl.json` — conhecimento político dela (Renan Santos, MBL/Missão e Bukele), atualizado por manchetes
 
+
+## Doação via Pix
+
+Se este projeto te ajudou e você quiser apoiar, pode fazer uma doação via Pix usando a chave de e-mail:
+
+**`tmedruos@gmail.com`**
+
+Qualquer valor ajuda. Obrigado!
+
 ## Aviso
 
 Projeto pessoal de experimento, feito para grupos de amigos adultos.
